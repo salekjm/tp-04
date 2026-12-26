@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Annuaire santé</title>
+  <style>
+    a[href^="tel:"] {
+      color: green;
+      font-weight: bold;
+    }
+    a[href^="mailto:"] {
+      color: purple;
+    }
+    a[href$=".pdf"] {
+      color: red;
+    }
+    a[href*="urgence"] {
+      background-color: yellow;
+    }
+    [title] {
+      border-bottom: 1px dotted currentColor;
+    }
+    [data-etat~="critique"] {
+      background-color: pink;
+    }
+    [data-etat="ferme"] {
+      color: gray;
+    }
+    [lang|="ar"] {
+      direction: rtl;
+    }
+    input[type="number"] {
+      border: 2px solid blue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Centre de santé Annuaire</h1>
+  <a href="tel:0500000001">Appeler l'accueil</a><br>
+  <a href="tel:0500000002">Appeler l'ambulance</a><br>
+  <a href="mailto:centre@exemple.ma">Écrire au centre</a><br>
+  <a href="guide-vaccination.pdf">Guide de vaccination</a><br>
+  <a href="https://exemple.ma/urgence-nuit">Garde de nuit</a>
+  <p title="Sur rendez-vous">Consultation prénatale</p>
+  <p data-etat="critique stock">Pharmacie</p>
+  <p data-etat="panne critique">Radiologie</p>
+  <p data-etat="ferme">Cabinet dentaire</p>
+  <p lang="ar">مرحبا بكم</p>
+  <p lang="ar-MA">المستعجلات</p>
+  <input type="number" placeholder="Âge">
+  <input type="text" placeholder="Douar">
+</body>
+</html>
