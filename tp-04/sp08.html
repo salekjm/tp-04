@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Combinateurs</title>
+  <style>
+    .box p {
+      color: #0000FF;
+    }
+    .container > ul > li {
+      background-color: #D3D3D3;
+    }
+    .box p + span {
+      color: #FF0000;
+    }
+    .fin ~ span {
+      background-color: #FFA500;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Titre</h2>
+    <p class="intro">Paragraphe d'intro.</p>
+    <div class="box">
+      <p>Texte A</p>
+      <p>Texte B</p>
+      <span>Message 1</span>
+      <span>Message 2</span>
+    </div>
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2
+        <ul>
+          <li>Sous-item A</li>
+          <li>Sous-item B</li>
+        </ul>
+      </li>
+      <li>Item 3</li>
+    </ul>
+    <p class="fin">Paragraphe de fin.</p>
+    <span class="note">Note finale</span>
+  </div>
+</body>
+</html>

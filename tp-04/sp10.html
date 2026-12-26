@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Bulletin eau</title>
+  <style>
+    tr:first-child {
+      background-color: #0b6fbf;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:last-child {
+      font-weight: bold;
+    }
+    tr:nth-last-child(2) {
+      background-color: orange;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+    }
+    th:nth-child(2),
+    td:nth-child(2) {
+      text-align: center;
+    }
+    th:last-child,
+    td:last-child {
+      text-align: right;
+    }
+    td:empty {
+      background-color: red;
+    }
+    li:only-child {
+      border: 2px solid black;
+    }
+    div p:first-of-type {
+      color: blue;
+    }
+    div p:nth-last-of-type(2) {
+      font-weight: bold;
+    }
+    div p:last-of-type {
+      color: green;
+    }
+    span:only-of-type {
+      background-color: yellow;
+    }
+    div :not(p) {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr><th>Commune</th><th>Puits</th><th>Réserve</th></tr>
+    <tr><td>Asrir</td><td>6</td><td>40 %</td></tr>
+    <tr><td>Fask</td><td></td><td>15 %</td></tr>
+    <tr><td>Taghjijt</td><td>9</td><td>55 %</td></tr>
+    <tr><td>Mirleft</td><td>4</td><td></td></tr>
+    <tr><td>Total</td><td>19</td><td>37 %</td></tr>
+  </table>
+  <ul>
+    <li>Puits à sec à Fask</li>
+  </ul>
+  <ul>
+    <li>Fuite</li>
+    <li>Pompe en panne</li>
+  </ul>
+  <div>
+    <h4>Notes</h4>
+    <p>Relevé du lundi.</p>
+    <p>Prochaine visite jeudi.</p>
+    <p>Économisez l'eau.</p>
+    <span>Source: commune</span>
+  </div>
+</body>
+</html>

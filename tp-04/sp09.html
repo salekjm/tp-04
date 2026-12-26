@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rendez-vous</title>
+  <style>
+    input:required {
+      border: 2px solid red;
+    }
+    input:optional {
+      border: 2px dashed gray;
+    }
+    input:focus {
+      background-color: lightyellow;
+    }
+    input:out-of-range {
+      color: red;
+    }
+    input:in-range {
+      color: green;
+    }
+    input[type="email"]:valid {
+      background-color: #e6ffed;
+    }
+    input[type="email"]:invalid {
+      background-color: #ffe6e6;
+    }
+    input:read-only {
+      background-color: #e0e0e0;
+    }
+    input:disabled {
+      text-decoration: line-through;
+    }
+    input:checked {
+      outline: 3px solid green;
+    }
+    button:hover {
+      background-color: #0b6fbf;
+      color: white;
+    }
+    button:active {
+      background-color: #064273;
+    }
+    #consignes:target {
+      background-color: yellow;
+    }
+    a:link {
+      color: blue;
+    }
+    a:visited {
+      color: purple;
+    }
+  </style>
+</head>
+<body>
+  <h1>Demande de rendez-vous</h1>
+  <p>Dossier: <input type="text" value="D-2026-07" readonly></p>
+  <p>Nom: <input type="text" required></p>
+  <p>Âge : <input type="number" min="0" max="120" value="150"></p>
+  <p>Email: <input type="email" placeholder="facultatif"></p>
+  <p>Médecin : <input type="text" value="Non affecté" disabled></p>
+  <p><input type="checkbox" checked> Cas urgent</p>
+  <button>Envoyer</button>
+  <p><a href="#consignes">Voir les consignes</a></p>
+  <p><a href="https://exemple.ma/aide">Aide</a></p>
+  <div id="consignes">Apporte ton dossier médical.</div>
+</body>
+</html>

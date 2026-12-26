@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 10</title>
+  <style>
+    input { padding: 5px; }
+    input:checked { outline: 3px solid green; }
+    input:enabled { border: 2px solid blue; }
+    input:read-write { background-color: #eaffea; }
+    input:read-only { background-color: #e0e0e0; }
+    input:disabled {
+      background-color: #f8d7da;
+      border: 2px dashed gray;
+    }
+    input:optional { font-style: italic; }
+    input:required { border: 2px solid red; }
+  </style>
+</head>
+<body>
+  <p><input type="checkbox" checked> Bourse
+  <input type="checkbox"> Internat</p>
+  <p>Nom: <input type="text" required></p>
+  <p>Surnom: <input type="text"></p>
+  <p>Matricule: <input type="text" value="ETU-2026" readonly></p>
+  <p>Frais: <input type="text" value="Indisponible" disabled></p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Guide</title>
+  <style>
+    :root {
+      --couleur-principale: #0b6fbf;
+      --couleur-secondaire: #c2185b;
+    }
+    h1 {
+      color: var(--couleur-principale);
+    }
+    p::first-letter {
+      font-size: 2em;
+      color: var(--couleur-secondaire);
+    }
+    p::first-line {
+      font-weight: bold;
+    }
+    :lang(ar) {
+      direction: rtl;
+      color: var(--couleur-secondaire);
+    }
+    h3::before {
+      content: "◆ ";
+      color: var(--couleur-principale);
+    }
+    a[href^="https"]::after {
+      content: " (externe)";
+      color: var(--couleur-principale);
+    }
+  </style>
+</head>
+<body>
+  <h1>Guide de l'étudiant</h1>
+  <p>Étudier loin de sa famille demande une bonne organisation : logement, transport, bourse et inscription doivent être préparés plusieurs semaines avant la rentrée universitaire.</p>
+  <h3>Logement</h3>
+  <p lang="ar">الحي الجامعي</p>
+  <h3>Bourse</h3>
+  <p lang="ar">المنحة الدراسية</p>
+  <a href="https://exemple.ma/bourse">Déposer le dossier</a><br>
+  <a href="contact.html">Nous contacter</a>
+</body>
+</html>
